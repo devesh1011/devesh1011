@@ -21,11 +21,11 @@ I build **Web3, AI and backend systems**, mostly at hackathons, where I ship ful
 
 ## Featured projects
 
-- **[Kestrel](https://github.com/devesh1011/Kestrel)**: borrow against your DePIN node and repay with its rewards. [Live](https://kestrelfinance.vercel.app)
-- **[Miru](https://github.com/devesh1011/Miru)**: non-custodial copy trading on Sui DeepBook V3, through a [Telegram bot](https://t.me/deepmirror_sui_bot)
+- **[Equinox](https://github.com/devesh1011/equinox)**: open a basket of Solana perp positions across crypto, stocks, ETFs and FX in one atomic transaction. [Live](https://equinox-beta-coral.vercel.app)
 - **[Dromeus](https://github.com/devesh1011/dromeus)**: Python library for decentralized federated learning over AXL
-- **[AI Companion Chat App](https://github.com/devesh1011/ai-companion-chat-app)**: real-time chat with AI characters on a microservices backend
-- **[HushPerps](https://hushperps.vercel.app)**: private perps trading on Solana with zero-knowledge proofs
+- **[Fundswap](https://github.com/devesh1011/funding-rate-swap)**: on-chain market for swapping perpetual funding rates, on NEAR. [Live](https://fundswap-drab.vercel.app)
+- **[ReceivableX](https://github.com/devesh1011/ethonline)**: institutional receivables pools for India's invoice-financing market, on Hedera. [Live](https://receivablex.vercel.app)
+- **[Benzo](https://github.com/devesh1011/benzo)**: pooled confidential recurring DCA on Flare, with strategy state kept private inside a TEE
 
 ## Contributions
 
